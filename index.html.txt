@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Майорська гімназія</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f4f6fb;
+color:#333;
+}
+
+header{
+background:linear-gradient(120deg,#1a4fb8,#2d7df0);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+header h1{
+margin:0;
+font-size:34px;
+}
+
+header p{
+font-size:18px;
+}
+
+nav{
+background:#0d47a1;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+padding:15px 20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+background:#1565c0;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:30px 20px;
+}
+
+.section{
+margin-bottom:40px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.section h2{
+color:#0d47a1;
+margin-top:0;
+}
+
+.news{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.news-card{
+background:#f7f9ff;
+padding:20px;
+border-radius:8px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:8px;
+}
+
+footer{
+background:#0d47a1;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Майорська гімназія</h1>
+
+<p>
+Комунальний заклад  
+Захарівської селищної ради  
+Роздільнянського району  
+Одеської області
+</p>
+
+</header>
+
+<nav>
+
+<a href="#about">Про гімназію</a>
+<a href="#education">Освітній процес</a>
+<a href="#students">Учням</a>
+<a href="#parents">Батькам</a>
+<a href="#news">Новини</a>
+<a href="#gallery">Галерея</a>
+<a href="#contacts">Контакти</a>
+
+</nav>
+
+<div class="container">
+
+<section class="section" id="about">
+
+<h2>Про гімназію</h2>
+
+<p>
+Майорська гімназія — заклад освіти, у якому створені умови для
+якісного навчання, розвитку здібностей та формування
+успішної особистості.  
+Наш колектив працює над тим, щоб кожна дитина почувалася
+в школі безпечно, комфортно та мала можливість розкрити свої таланти.
+</p>
+
+</section>
+
+<section class="section" id="education">
+
+<h2>Освітній процес</h2>
+
+<ul>
+
+<li>Освітні програми НУШ</li>
+
+<li>Інклюзивне навчання</li>
+
+<li>Гуртки та творчі об'єднання</li>
+
+<li>Олімпіади та конкурси</li>
+
+<li>Виховна робота</li>
+
+</ul>
+
+</section>
+
+<section class="section" id="students">
+
+<h2>Учням</h2>
+
+<ul>
+
+<li>Розклад уроків</li>
+
+<li>Розклад дзвінків</li>
+
+<li>Дистанційне навчання</li>
+
+<li>Шкільні правила</li>
+
+</ul>
+
+</section>
+
+<section class="section" id="parents">
+
+<h2>Батькам</h2>
+
+<ul>
+
+<li>Зарахування до гімназії</li>
+
+<li>Організація харчування</li>
+
+<li>Безпечне освітнє середовище</li>
+
+<li>Протидія булінгу</li>
+
+</ul>
+
+</section>
+
+<section class="section" id="news">
+
+<h2>Новини гімназії</h2>
+
+<div class="news">
+
+<div class="news-card">
+<h3>Свято весни</h3>
+<p>У гімназії відбувся святковий концерт до Міжнародного жіночого дня.</p>
+</div>
+
+<div class="news-card">
+<h3>День рідної мови</h3>
+<p>Учні взяли участь у конкурсах та вікторинах до Дня рідної мови.</p>
+</div>
+
+<div class="news-card">
+<h3>Пам'ятаємо героїв</h3>
+<p>У школі відбулася лінійка пам'яті наших захисників.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="gallery">
+
+<h2>Фотогалерея</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/400/250">
+
+<img src="https://picsum.photos/401/250">
+
+<img src="https://picsum.photos/402/250">
+
+<img src="https://picsum.photos/403/250">
+
+</div>
+
+</section>
+
+<section class="section" id="contacts">
+
+<h2>Контакти</h2>
+
+<p>
+
+Адреса: с. Майорське  
+<br>вул. Шкільна, 1
+
+<br><br>
+
+Телефон: (додайте номер)
+
+<br>
+
+Email: (додайте email)
+
+</p>
+
+</section>
+
+</div>
+
+<footer>
+
+© 2026 Майорська гімназія
+
+</footer>
+
+</body>
+
+</html>
